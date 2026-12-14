@@ -89,7 +89,6 @@ function main() {
 
     # Panes
     tmux bind-key -T mjansen -N "Split the active pane horizontally" % split-window -h -c "#{pane_current_path}"
-    tmux bind-key -T mjansen -N "Focus the next pane" -r Tab "select-pane -t :.+"
     tmux bind-key -T mjansen -N "Kill the active pane" x confirm-before -p "kill-pane #P? (y/n)" kill-pane
 
 
