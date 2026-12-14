@@ -33,3 +33,6 @@ set -g @plugin 'laktak/tome'
 # set -g @extrakto_key 'tab'
 set -g @plugin 'laktak/extrakto'
 
+# Improved help page
+set -g @plugin 'james1236/tmux-cheatsheet'
+
